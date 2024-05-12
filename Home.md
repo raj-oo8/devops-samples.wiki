@@ -1,7 +1,7 @@
 # GitHub Services
 
 ## Description
-GitHub Services is a repository that focuses on [add more details about the repository here].
+GitHub Services is a repository that focuses on demoing feature of GitHub using Blazor Web Assembly and Azure Static Web Apps.
 
 ## Language Composition
 The repository primarily consists of several languages with the following distribution:
